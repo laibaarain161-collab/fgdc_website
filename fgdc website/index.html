@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FGDC Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        /* Header */
+        header {
+            background-color: #0a3d62;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+        }
+
+        header img {
+            width: 70px;
+            margin-right: 20px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Banner */
+        .banner img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        h2 {
+            color: #0a3d62;
+        }
+
+        /* About */
+        .about p {
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        table, th, td {
+            border: 1px solid #888;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0a3d62;
+            color: white;
+        }
+
+        /* Form */
+        form {
+            background-color: white;
+            padding: 25px;
+            width: 60%;
+            margin: auto;
+            border-radius: 5px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px 0;
+        }
+
+        button {
+            background-color: #0a3d62;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Contact */
+        .contact {
+            background-color: #dff9fb;
+        }
+
+        footer {
+            background-color: #0a3d62;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="photos/fg logo.jpeg" alt="FGDC Logo">
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Gallery</a>
+        <a href="#">Admissions</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- Building Image -->
+<div class="banner">
+    <img src="photos/images4.jpeg" alt="College Building">
+</div>
+
+<!-- About Us -->
+<section class="about">
+    <h2>About Us</h2>
+    <p>
+        Federal Government Degree College (FGDC) is a renowned educational
+        institution dedicated to academic excellence and character building.
+        The college provides quality education at intermediate and degree levels.
+    </p>
+    <p>
+        Our experienced faculty, modern laboratories, disciplined environment,
+        and student-focused approach help learners achieve their academic and
+        professional goals.
+    </p>
+    <p>
+        FGDC also encourages co-curricular activities, seminars, and workshops
+        to promote leadership, confidence, and social responsibility.
+    </p>
+</section>
+
+<!-- Gallery -->
+<section>
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="photos/img 1.jpeg">
+        <img src="photos/image 2.jpeg">
+        <img src="photos/images3.jpeg">
+        <img src="photos/images4.jpeg">
+    </div>
+</section>
+
+<!-- Table -->
+<section>
+    <h2>Departments</h2>
+    <table>
+        <tr>
+            <th>Department</th>
+            <th>Program</th>
+            <th>Duration</th>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td>ICS / BSCS</td>
+            <td>2 - 4 Years</td>
+        </tr>
+        <tr>
+            <td>Pre-Engineering</td>
+            <td>FSc</td>
+            <td>2 Years</td>
+        </tr>
+        <tr>
+            <td>Pre-Medical</td>
+            <td>FSc</td>
+            <td>2 Years</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Form -->
+<section>
+    <h2>Admission Form</h2>
+    <form>
+        <label>Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Phone</label>
+        <input type="text">
+
+        <label>Message</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p><b>Address:</b> Federal Government Degree College, Pakistan</p>
+    <p><b>Contact Number:</b> +92 300 1234567</p>
+    <p><b>Email:</b> info@fgdc.edu.pk</p>
+</section>
+
+<footer>
+    © 2026 FGDC | All Rights Reserved
+</footer>
+
+</body>
+</html>
